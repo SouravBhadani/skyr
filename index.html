@@ -3,44 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b16">
-  <meta name="description" content="SKYR — Success Keeps You Rising. The personal technology and creative space of Sourav Bhadani, Staff Software Engineer and builder.">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="SKYR — Success Keeps You Rising. The personal technology and creative space of Sourav Kumar, Staff Software Engineer and builder.">
   <title>SKYR — Success Keeps You Rising</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#080b16;--panel:#101626;--text:#f4f6fb;--muted:#929caf;--line:rgba(255,255,255,.11);--accent:#a6f36b;--blue:#7c9cff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;overflow-x:hidden}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 22%,rgba(77,105,195,.17),transparent 36%),radial-gradient(ellipse at 15% 78%,rgba(99,175,87,.08),transparent 32%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,64px 64px,64px 64px}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
-    header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font:700 29px "Space Grotesk",sans-serif;letter-spacing:-1.8px}.logo span{color:var(--accent)}
-    nav{display:flex;gap:34px;align-items:center}nav a,.eyebrow,.kicker{font-size:11px;letter-spacing:2px;font-weight:700}nav a{color:#c3cad7;transition:color .2s}nav a:hover{color:var(--accent)}
-    .hero{min-height:650px;display:flex;align-items:center;position:relative;padding:100px 0 110px}.hero-copy{max-width:850px;position:relative;z-index:1}
-    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--accent);margin-bottom:30px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--accent)}
-    h1{font:600 clamp(48px,8.2vw,104px)/.99 "Space Grotesk",sans-serif;letter-spacing:-.075em;margin:0;max-width:900px}h1 .line{display:block}h1 .accent{color:var(--accent)}
-    .hero h2{font:500 clamp(21px,3vw,30px) "Space Grotesk",sans-serif;color:#c9d2e2;margin:34px 0 14px;letter-spacing:-.7px}.intro{max-width:540px;color:var(--muted);font-size:17px;line-height:1.8;margin:0}
-    .cta{display:inline-flex;align-items:center;gap:22px;margin-top:38px;padding:16px 21px;border:1px solid rgba(166,243,107,.55);border-radius:4px;color:var(--accent);font-size:13px;font-weight:700;transition:.25s}.cta:hover{background:var(--accent);color:#10170d;transform:translateY(-3px)}.cta span{font-size:19px;transition:transform .2s}.cta:hover span{transform:translateX(4px)}
-    .orb{position:absolute;width:min(43vw,510px);aspect-ratio:1;right:0;top:50%;transform:translateY(-50%);border-radius:50%;border:1px solid rgba(166,243,107,.16);background:radial-gradient(circle at 50% 50%,rgba(124,156,255,.12),rgba(124,156,255,.025) 43%,transparent 69%);box-shadow:inset 0 0 80px rgba(124,156,255,.05),0 0 100px rgba(124,156,255,.05)}
-    .orb:before,.orb:after{content:"";position:absolute;inset:12%;border:1px solid rgba(166,243,107,.13);border-radius:50%;transform:rotate(-32deg) scaleX(.42)}.orb:after{inset:0;transform:rotate(45deg) scaleX(.42);border-color:rgba(124,156,255,.2)}.orb-core{position:absolute;inset:38%;border-radius:50%;background:var(--accent);filter:blur(38px);opacity:.22}.orb-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--accent);top:19%;left:25%;box-shadow:0 0 22px var(--accent)}
-    .section{padding:82px 0 105px;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}.kicker{color:var(--accent)}.section-head h2{font:500 clamp(28px,4vw,42px) "Space Grotesk",sans-serif;letter-spacing:-1.8px;margin:12px 0 0}.section-note{font-size:13px;color:var(--muted);max-width:240px;line-height:1.6}
-    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:start}.about-copy p{font-size:15px;line-height:1.95;color:#aeb8ca;margin:0 0 18px}.about-copy strong{color:#f1f4fa;font-weight:600}.about-copy .lead{font:500 clamp(20px,2.5vw,27px)/1.5 "Space Grotesk",sans-serif;color:#e8edf7;letter-spacing:-.6px;margin-bottom:23px}
-    .focus-list{border-top:1px solid var(--line)}.focus-item{display:flex;gap:17px;padding:18px 0;border-bottom:1px solid var(--line)}.focus-item .idx{font:500 12px "Space Grotesk";color:var(--accent);padding-top:3px}.focus-item h3{font:600 15px "Space Grotesk";margin:0 0 5px}.focus-item p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}
-    .profile-link{display:inline-flex;align-items:center;gap:12px;color:var(--accent);font-size:13px;font-weight:700;margin-top:16px;border-bottom:1px solid rgba(166,243,107,.4);padding-bottom:8px}.profile-link:hover{color:#d4ffb5}
-    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{min-height:220px;padding:25px 22px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:7px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,background .25s}.tile:hover{transform:translateY(-6px);border-color:rgba(166,243,107,.45);background:linear-gradient(145deg,rgba(166,243,107,.09),rgba(255,255,255,.025))}
-    .tile:after{content:"";position:absolute;width:120px;height:120px;border:1px solid rgba(255,255,255,.07);border-radius:50%;right:-55px;bottom:-60px;box-shadow:0 0 0 18px rgba(255,255,255,.018),0 0 0 36px rgba(255,255,255,.012)}.tile .number{font:500 12px "Space Grotesk";color:#758198}.tile h3{font:600 22px "Space Grotesk";letter-spacing:-.7px;margin:50px 0 7px}.tile p{font-size:13px;color:var(--muted);margin:0}.tile .arrow{position:absolute;right:22px;top:22px;color:var(--accent);font-size:18px}
-    footer{border-top:1px solid var(--line);padding:27px 0;color:#7f899b;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:#dce2ed;font-weight:700;letter-spacing:.5px}.footer-brand span{color:var(--accent)}
+    :root{color-scheme:light;--bg:#f7f8f5;--paper:#fff;--ink:#17231f;--muted:#68746e;--line:#e5eae4;--accent:#367b5a;--accent-soft:#e8f2eb;--blue:#dfeaf4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 84% 12%,rgba(184,211,226,.42),transparent 34%),radial-gradient(ellipse at 8% 65%,rgba(202,226,205,.35),transparent 34%),linear-gradient(rgba(30,70,48,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(30,70,48,.025) 1px,transparent 1px);background-size:auto,auto,72px 72px,72px 72px}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 52px));margin:auto}
+    header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(247,248,245,.76);backdrop-filter:blur(16px);position:relative;z-index:5}
+    .logo{font:800 29px "Manrope",sans-serif;letter-spacing:-2px}.logo span{color:var(--accent)}
+    nav{display:flex;gap:34px;align-items:center}nav a{font-size:11px;letter-spacing:1.8px;font-weight:700;color:#58655e;transition:color .2s}nav a:hover{color:var(--accent)}
+    .nav-contact{padding:11px 17px;border:1px solid #cbd8ce;border-radius:4px}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;padding:100px 0 110px}
+    .hero-copy{max-width:790px;position:relative;z-index:1}.eyebrow,.kicker{font-size:10px;letter-spacing:2.3px;font-weight:800;text-transform:uppercase}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--accent);margin-bottom:29px}.eyebrow:before{content:"";width:31px;height:1px;background:var(--accent)}
+    h1{font:800 clamp(49px,8.2vw,103px)/.99 "Manrope",sans-serif;letter-spacing:-.085em;margin:0;max-width:900px}h1 .line{display:block}h1 .accent{color:var(--accent)}
+    .hero h2{font:600 clamp(21px,3vw,29px) "Manrope",sans-serif;color:#52645a;margin:31px 0 14px;letter-spacing:-.8px}.intro{max-width:530px;color:var(--muted);font-size:17px;line-height:1.85;margin:0}
+    .cta{display:inline-flex;align-items:center;gap:25px;margin-top:36px;padding:15px 20px;background:var(--ink);border:1px solid var(--ink);border-radius:4px;color:#fff;font-size:12px;font-weight:700;transition:.25s}.cta:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-3px)}.cta span{font-size:18px;transition:transform .2s}.cta:hover span{transform:translateX(4px)}
+    .hero-art{position:absolute;width:min(43vw,490px);aspect-ratio:1;right:0;top:50%;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.9),rgba(230,240,231,.8) 42%,rgba(219,232,239,.4) 67%,transparent 70%);border:1px solid rgba(91,139,105,.18);box-shadow:0 30px 90px rgba(56,91,69,.09)}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;inset:12%;border:1px solid rgba(54,123,90,.24);border-radius:50%;transform:rotate(-32deg) scaleX(.43)}.hero-art:after{inset:0;transform:rotate(45deg) scaleX(.43);border-color:rgba(93,139,174,.27)}
+    .art-core{position:absolute;inset:38%;border-radius:50%;background:#82b99a;filter:blur(34px);opacity:.5}.art-dot{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);top:18%;left:25%;box-shadow:0 0 0 7px rgba(54,123,90,.1),0 0 22px rgba(54,123,90,.4)}
+    .hero-tag{position:absolute;right:3%;bottom:17%;font-size:9px;letter-spacing:2px;color:#71877a;font-weight:800}
+    .section{padding:85px 0 100px;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.kicker{color:var(--accent)}.section-head h2{font:700 clamp(29px,4vw,43px) "Manrope",sans-serif;letter-spacing:-2px;margin:12px 0 0}.section-note{font-size:13px;color:var(--muted);max-width:260px;line-height:1.7}
+    .about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:75px;align-items:start}.about-copy p{font-size:14px;line-height:1.95;color:#657169;margin:0 0 17px}.about-copy strong{color:#26372d;font-weight:700}.about-copy .lead{font:600 clamp(20px,2.5vw,27px)/1.55 "Manrope",sans-serif;color:#26372d;letter-spacing:-.7px;margin-bottom:22px}
+    .focus-list{border-top:1px solid #dce4dc}.focus-item{display:flex;gap:17px;padding:19px 0;border-bottom:1px solid #dce4dc}.focus-item .idx{font:800 11px "Manrope";color:var(--accent);padding-top:3px}.focus-item h3{font:700 14px "Manrope";margin:0 0 6px}.focus-item p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+    .profile-link{display:inline-flex;align-items:center;gap:12px;color:var(--accent);font-size:12px;font-weight:800;margin-top:14px;border-bottom:1px solid #a9c6b2;padding-bottom:8px}.profile-link:hover{color:#1d5438}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.tile{min-height:220px;padding:25px 23px;background:rgba(255,255,255,.78);border:1px solid #e5eae4;border-radius:7px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}.tile:hover{transform:translateY(-6px);border-color:#b9d0bf;box-shadow:0 18px 40px rgba(45,75,55,.08)}
+    .tile:after{content:"";position:absolute;width:125px;height:125px;border:1px solid rgba(54,123,90,.13);border-radius:50%;right:-58px;bottom:-64px;box-shadow:0 0 0 18px rgba(54,123,90,.035),0 0 0 36px rgba(54,123,90,.025)}.tile .number{font:800 10px "Manrope";letter-spacing:1px;color:#87958b}.tile h3{font:700 21px "Manrope";letter-spacing:-.7px;margin:51px 0 7px}.tile p{font-size:12px;color:var(--muted);margin:0}.tile .arrow{position:absolute;right:22px;top:22px;color:var(--accent);font-size:18px}
+    .contact-section{background:#edf3ed;border-top:1px solid #dfe8df}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contact-copy h2{font:700 clamp(32px,4vw,48px)/1.1 "Manrope",sans-serif;letter-spacing:-2px;margin:13px 0 15px}.contact-copy p{color:var(--muted);font-size:14px;line-height:1.8;max-width:400px}
+    .contact-card{background:rgba(255,255,255,.8);border:1px solid #dce6dc;border-radius:8px;padding:10px 25px;box-shadow:0 18px 50px rgba(42,74,48,.045)}
+    .contact-row{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:19px 0;border-bottom:1px solid #e7ede7}.contact-row:last-child{border-bottom:0}.contact-label{font-size:9px;letter-spacing:1.8px;color:#849188;font-weight:800}.contact-value{font-size:14px;font-weight:600;color:#26372d;text-align:right;overflow-wrap:anywhere}.contact-value a:hover{color:var(--accent)}
+    footer{padding:28px 0;color:#78847c;font-size:11px;background:var(--bg)}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:#26372d;font-weight:800;letter-spacing:.5px}.footer-brand span{color:var(--accent)}.footer-links{display:flex;gap:20px}.footer-links a:hover{color:var(--accent)}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:850px){.orb{right:-100px;opacity:.55}.grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:590px}.about-grid{grid-template-columns:1fr;gap:35px}}
-    @media(max-width:560px){.wrap{width:min(100% - 36px,1160px)}header{height:74px}.logo{font-size:26px}nav{gap:15px}nav a{font-size:9px;letter-spacing:1px}.hero{min-height:600px;padding:90px 0}.orb{width:300px;right:-155px;top:40%;opacity:.35}.hero-copy{max-width:100%}.intro{font-size:15px}.section{padding:65px 0 75px}.section-head{display:block}.section-note{margin-top:15px}.grid{gap:10px}.tile{min-height:190px;padding:18px 15px}.tile h3{font-size:19px;margin-top:42px}.tile p{font-size:12px}.tile .arrow{right:15px;top:15px}.footer-inner{align-items:flex-start;flex-direction:column;gap:10px}}
+    @media(max-width:850px){.hero-art{right:-100px;opacity:.55}.grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:590px}.about-grid{grid-template-columns:1fr;gap:35px}.contact-grid{grid-template-columns:1fr;gap:25px}}
+    @media(max-width:560px){.wrap{width:min(100% - 36px,1160px)}header{height:74px}.logo{font-size:26px}nav{gap:13px}nav a{font-size:9px;letter-spacing:1px}.nav-contact{padding:9px 10px}.hero{min-height:590px;padding:85px 0}.hero-art{width:300px;right:-160px;top:40%;opacity:.4}.hero-copy{max-width:100%}.intro{font-size:15px}.section{padding:65px 0 75px}.section-head{display:block}.section-note{margin-top:15px}.grid{gap:10px}.tile{min-height:185px;padding:18px 15px}.tile h3{font-size:18px;margin-top:42px}.tile p{font-size:11px}.tile .arrow{right:15px;top:15px}.contact-card{padding:7px 16px}.contact-row{align-items:flex-start;flex-direction:column;gap:7px}.contact-value{text-align:left}.footer-inner{align-items:flex-start;flex-direction:column;gap:13px}.footer-links{gap:16px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <a class="logo" href="#" aria-label="SKYR home">SKYR<span>.</span></a>
-      <nav aria-label="Main navigation"><a href="#about-me">ABOUT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a></nav>
+      <a class="logo" href="#home" aria-label="SKYR home">SKYR<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="#about-me">ABOUT</a><a href="#projects">PROJECTS</a><a class="nav-contact" href="#contact">CONTACT</a></nav>
     </header>
     <main>
       <section class="hero" id="home">
@@ -51,7 +59,7 @@
           <p class="intro">Building digital experiences, technology and ideas that move people forward.</p>
           <a class="cta" href="#projects">Explore SKYR <span>→</span></a>
         </div>
-        <div class="orb" aria-hidden="true"><div class="orb-core"></div><div class="orb-dot"></div></div>
+        <div class="hero-art" aria-hidden="true"><div class="art-core"></div><div class="art-dot"></div><div class="hero-tag">IDEAS IN MOTION · 2026</div></div>
       </section>
 
       <section class="section" id="about-me">
@@ -61,7 +69,7 @@
         </div>
         <div class="about-grid">
           <div class="about-copy reveal">
-            <p class="lead">I'm Sourav Bhadani — a software engineer who enjoys turning complex problems into useful, dependable technology.</p>
+            <p class="lead">I'm Sourav Kumar — a software engineer who enjoys turning complex problems into useful, dependable technology.</p>
             <p>I’m a <strong>Staff Software Engineer at Uplight</strong>, with around 12 years of experience building and evolving software products. My work sits at the intersection of backend engineering, platform thinking and product outcomes: understanding the real problem, designing a practical solution, and helping teams deliver it with confidence.</p>
             <p>Over the years, I’ve worked on backend services, APIs, data-intensive workflows and distributed systems. I’m particularly interested in making systems <strong>faster, more scalable and more reliable</strong> — whether that means improving database performance, simplifying an architecture, removing operational bottlenecks or making a complex workflow easier to operate.</p>
             <p>I enjoy taking ownership beyond writing code: exploring a problem end to end, collaborating with product and engineering partners, sharing context, mentoring teammates and helping turn technical improvements into measurable product impact.</p>
@@ -84,15 +92,34 @@
           <p class="section-note">Curiosity creates possibilities. We turn them into experiences.</p>
         </div>
         <div class="grid">
-          <a class="tile reveal" href="#contact"><span class="number">01 / PLAY</span><span class="arrow">↗</span><h3>Gaming</h3><p>Interactive experiences</p></a>
+          <a class="tile reveal" href="https://souravbhadani.github.io/games/"><span class="number">01 / PLAY</span><span class="arrow">↗</span><h3>Gaming</h3><p>Interactive experiences</p></a>
           <a class="tile reveal" href="#contact"><span class="number">02 / BUILD</span><span class="arrow">↗</span><h3>Technology</h3><p>Software and tools</p></a>
           <a class="tile reveal" href="#contact"><span class="number">03 / EXPLORE</span><span class="arrow">↗</span><h3>Innovation</h3><p>Ideas into products</p></a>
           <a class="tile reveal" href="#contact"><span class="number">04 / CREATE</span><span class="arrow">↗</span><h3>Projects</h3><p>Building what's next</p></a>
         </div>
       </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <div class="kicker">LET'S CONNECT</div>
+            <h2>Have an idea?<br>Let's make it happen.</h2>
+            <p>For professional conversations, collaborations, technology discussions or just to say hello, feel free to reach out.</p>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-row"><span class="contact-label">NAME</span><span class="contact-value">Sourav Kumar</span></div>
+            <div class="contact-row"><span class="contact-label">EMAIL</span><span class="contact-value"><a href="mailto:souravbhadani94@gmail.com">souravbhadani94@gmail.com</a></span></div>
+            <div class="contact-row"><span class="contact-label">MOBILE</span><span class="contact-value"><a href="tel:+918750902613">+91 87509 02613</a></span></div>
+            <div class="contact-row"><span class="contact-label">LINKEDIN</span><span class="contact-value"><a href="https://www.linkedin.com/in/souravbhadani/" target="_blank" rel="noopener noreferrer">View professional profile ↗</a></span></div>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer id="contact">
-      <div class="footer-inner"><div>© 2026 <span class="footer-brand">SKYR</span> · Success Keeps You Rising</div><a href="mailto:hello@skyr.space">CONTACT <span style="color:var(--accent)">↗</span></a></div>
+    <footer>
+      <div class="footer-inner">
+        <div>© 2026 <span class="footer-brand">SKYR</span> · Success Keeps You Rising</div>
+        <div class="footer-links"><a href="#about-me">ABOUT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a><a href="mailto:souravbhadani94@gmail.com">EMAIL ↗</a></div>
+      </div>
     </footer>
   </div>
   <script>
