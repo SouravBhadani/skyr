@@ -36,12 +36,21 @@
     .profile-link{display:inline-flex;align-items:center;gap:12px;color:var(--accent);font-size:12px;font-weight:800;margin-top:14px;border-bottom:1px solid #a9c6b2;padding-bottom:8px}.profile-link:hover{color:#1d5438}
     .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.tile{min-height:220px;padding:25px 23px;background:rgba(255,255,255,.78);border:1px solid #e5eae4;border-radius:7px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}.tile:hover{transform:translateY(-6px);border-color:#b9d0bf;box-shadow:0 18px 40px rgba(45,75,55,.08)}
     .tile:after{content:"";position:absolute;width:125px;height:125px;border:1px solid rgba(54,123,90,.13);border-radius:50%;right:-58px;bottom:-64px;box-shadow:0 0 0 18px rgba(54,123,90,.035),0 0 0 36px rgba(54,123,90,.025)}.tile .number{font:800 10px "Manrope";letter-spacing:1px;color:#87958b}.tile h3{font:700 21px "Manrope";letter-spacing:-.7px;margin:51px 0 7px}.tile p{font-size:12px;color:var(--muted);margin:0}.tile .arrow{position:absolute;right:22px;top:22px;color:var(--accent);font-size:18px}
+    .impact-intro{max-width:690px;color:var(--muted);font-size:14px;line-height:1.85;margin:-15px 0 34px}
+    .impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+    .impact-card{padding:25px 26px;background:rgba(255,255,255,.82);border:1px solid #e2e9e2;border-radius:7px;min-height:190px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+    .impact-card:hover{transform:translateY(-4px);border-color:#b9d0bf;box-shadow:0 16px 36px rgba(45,75,55,.07)}
+    .impact-card .tag{font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent);font-weight:800}
+    .impact-card h3{font:700 19px "Manrope",sans-serif;letter-spacing:-.55px;margin:17px 0 9px}
+    .impact-card p{font-size:12px;line-height:1.8;color:var(--muted);margin:0;max-width:560px}
+    .impact-metric{display:inline-block;margin-top:15px;padding:7px 10px;background:var(--accent-soft);border-radius:4px;color:#2f684a;font:800 11px "Manrope",sans-serif;letter-spacing:.2px}
+    .impact-footnote{font-size:11px;line-height:1.7;color:#849188;margin:22px 0 0}
     .contact-section{background:#edf3ed;border-top:1px solid #dfe8df}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contact-copy h2{font:700 clamp(32px,4vw,48px)/1.1 "Manrope",sans-serif;letter-spacing:-2px;margin:13px 0 15px}.contact-copy p{color:var(--muted);font-size:14px;line-height:1.8;max-width:400px}
     .contact-card{background:rgba(255,255,255,.8);border:1px solid #dce6dc;border-radius:8px;padding:10px 25px;box-shadow:0 18px 50px rgba(42,74,48,.045)}
     .contact-row{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:19px 0;border-bottom:1px solid #e7ede7}.contact-row:last-child{border-bottom:0}.contact-label{font-size:9px;letter-spacing:1.8px;color:#849188;font-weight:800}.contact-value{font-size:14px;font-weight:600;color:#26372d;text-align:right;overflow-wrap:anywhere}.contact-value a:hover{color:var(--accent)}
     footer{padding:28px 0;color:#78847c;font-size:11px;background:var(--bg)}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:#26372d;font-weight:800;letter-spacing:.5px}.footer-brand span{color:var(--accent)}.footer-links{display:flex;gap:20px}.footer-links a:hover{color:var(--accent)}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:850px){.hero-art{right:-100px;opacity:.55}.grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:590px}.about-grid{grid-template-columns:1fr;gap:35px}.contact-grid{grid-template-columns:1fr;gap:25px}}
+    @media(max-width:850px){.hero-art{right:-100px;opacity:.55}.grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:590px}.about-grid{grid-template-columns:1fr;gap:35px}.contact-grid{grid-template-columns:1fr;gap:25px}.impact-grid{grid-template-columns:1fr}}
     @media(max-width:560px){.wrap{width:min(100% - 36px,1160px)}header{height:74px}.logo{font-size:26px}nav{gap:13px}nav a{font-size:9px;letter-spacing:1px}.nav-contact{padding:9px 10px}.hero{min-height:590px;padding:85px 0}.hero-art{width:300px;right:-160px;top:40%;opacity:.4}.hero-copy{max-width:100%}.intro{font-size:15px}.section{padding:65px 0 75px}.section-head{display:block}.section-note{margin-top:15px}.grid{gap:10px}.tile{min-height:185px;padding:18px 15px}.tile h3{font-size:18px;margin-top:42px}.tile p{font-size:11px}.tile .arrow{right:15px;top:15px}.contact-card{padding:7px 16px}.contact-row{align-items:flex-start;flex-direction:column;gap:7px}.contact-value{text-align:left}.footer-inner{align-items:flex-start;flex-direction:column;gap:13px}.footer-links{gap:16px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
   </style>
@@ -52,7 +61,7 @@
   <div class="wrap">
     <header>
       <a class="logo" href="#home" aria-label="SKYR home">SKYR<span>.</span></a>
-      <nav aria-label="Main navigation"><a href="#about-me">ABOUT</a><a href="#projects">PROJECTS</a><a class="nav-contact" href="#contact">CONTACT</a></nav>
+      <nav aria-label="Main navigation"><a href="#about-me">ABOUT</a><a href="#engineering-impact">IMPACT</a><a href="#projects">PROJECTS</a><a class="nav-contact" href="#contact">CONTACT</a></nav>
     </header>
     <main>
       <section class="hero" id="home">
@@ -90,6 +99,51 @@
         </div>
       </section>
 
+      <section class="section" id="engineering-impact">
+        <div class="section-head reveal">
+          <div><div class="kicker">SELECTED ENGINEERING WORK</div><h2>ENGINEERING IMPACT</h2></div>
+          <p class="section-note">Solving hard backend problems and turning engineering improvements into measurable outcomes.</p>
+        </div>
+        <p class="impact-intro reveal">A selection of engineering initiatives across distributed systems, background processing, platform capabilities and large-scale event workflows. The examples below are intentionally described at a product-neutral level.</p>
+        <div class="impact-grid">
+          <article class="impact-card reveal">
+            <span class="tag">Platform design · Constraints</span>
+            <h3>Constraint System</h3>
+            <p>Working on a constraint-driven system for representing and evaluating resource limits and eligibility rules, with a focus on clear configuration, dependable evaluation and maintainable platform behaviour.</p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="tag">Background processing · Sidekiq</span>
+            <h3>Sidekiq Batch Enqueuer</h3>
+            <p>Improving the way background workloads are grouped and enqueued, helping make asynchronous processing more controlled, efficient and easier to operate at scale.</p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="tag">Distributed systems · Event processing</span>
+            <h3>Large-scale Event Processing</h3>
+            <p>Reworked event creation and processing paths through parallel execution and database improvements, reducing bottlenecks in high-volume workflows.</p>
+            <span class="impact-metric">7 events: 35 min → 9 min</span>
+          </article>
+          <article class="impact-card reveal">
+            <span class="tag">Performance · Eligibility</span>
+            <h3>Resource & Group Eligibility</h3>
+            <p>Optimised resource and group eligibility evaluation in a high-volume event workflow, removing a major synchronous bottleneck and improving responsiveness.</p>
+            <span class="impact-metric">5 min → 2 sec</span>
+          </article>
+          <article class="impact-card reveal">
+            <span class="tag">APIs · Database performance</span>
+            <h3>Notification Service Optimisation</h3>
+            <p>Improved a high-volume notification query path after database load testing, reducing response time while lowering database pressure and improving service reliability.</p>
+            <span class="impact-metric">18 sec → 1 sec</span>
+          </article>
+          <article class="impact-card reveal">
+            <span class="tag">API scalability · Data access</span>
+            <h3>High-volume Resource APIs</h3>
+            <p>Redesigned resource retrieval and API workflows to handle substantially larger data volumes with much shorter processing times.</p>
+            <span class="impact-metric">60K resources in ~90 sec</span>
+          </article>
+        </div>
+        <p class="impact-footnote">Performance figures are representative results from specific workloads and test conditions; outcomes vary with workload and environment.</p>
+      </section>
+
       <section class="section" id="projects">
         <div class="section-head reveal">
           <div><div class="kicker">WHAT WE BUILD</div><h2>OUR ECOSYSTEM</h2></div>
@@ -122,7 +176,7 @@
     <footer>
       <div class="footer-inner">
         <div>© 2026 <span class="footer-brand">SKYR</span> · Success Keeps You Rising</div>
-        <div class="footer-links"><a href="#about-me">ABOUT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a><a href="mailto:souravbhadani94@gmail.com">EMAIL ↗</a><a href="/privacy-policy.html">PRIVACY</a><a href="/terms.html">TERMS</a><a href="https://games.skyr.space/">GAME CENTER ↗</a></div>
+        <div class="footer-links"><a href="#about-me">ABOUT</a><a href="#engineering-impact">IMPACT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a><a href="mailto:souravbhadani94@gmail.com">EMAIL ↗</a><a href="/privacy-policy.html">PRIVACY</a><a href="/terms.html">TERMS</a><a href="https://games.skyr.space/">GAME CENTER ↗</a></div>
       </div>
     </footer>
   </div>
